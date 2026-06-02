@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tom Steyer vs. Xavier Becerra: California Governor Evidence Guide</title>
+  <meta name="description" content="A public-evidence comparison of Tom Steyer and Xavier Becerra in the 2026 California governor primary.">
+  <style>
+    :root {
+      --ink: #17211b;
+      --muted: #5e6a62;
+      --line: #d9ded7;
+      --paper: #fbfbf7;
+      --band: #f1f5ef;
+      --green: #17543a;
+      --blue: #234e70;
+      --gold: #9b6a1e;
+      --red: #8b332d;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.58 Georgia, "Times New Roman", serif;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--green); }
+
+    header {
+      background: linear-gradient(180deg, #ffffff 0%, var(--band) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 56px 0 30px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 36px;
+      align-items: end;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 4.4rem);
+      max-width: 980px;
+    }
+
+    h2 {
+      margin-top: 56px;
+      padding-top: 18px;
+      border-top: 3px solid var(--ink);
+      font-size: clamp(1.7rem, 3vw, 2.55rem);
+    }
+
+    h3 {
+      margin-top: 30px;
+      font-size: 1.35rem;
+    }
+
+    h4 {
+      margin-top: 22px;
+      font-size: 1.05rem;
+      color: var(--green);
+    }
+
+    p { margin: 12px 0; }
+
+    .dek {
+      max-width: 850px;
+      font-size: 1.2rem;
+      color: #2f3b34;
+    }
+
+    .meta {
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .92rem;
+      color: var(--muted);
+    }
+
+    .meta strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: rgba(251, 251, 247, .96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    .toc {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0;
+      font-family: Arial, Helvetica, sans-serif;
+      white-space: nowrap;
+    }
+
+    .toc a {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--ink);
+      padding: 8px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: .88rem;
+    }
+
+    main { padding: 16px 0 72px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin: 18px 0;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 18px;
+      border-radius: 8px;
+    }
+
+    .panel h3 { margin-top: 0; }
+
+    .note {
+      border-left: 4px solid var(--gold);
+      background: #fff8e8;
+      padding: 12px 14px;
+      margin: 18px 0;
+    }
+
+    .verdict {
+      border-left: 4px solid var(--green);
+      background: #eef7f1;
+      padding: 12px 14px;
+      margin: 18px 0;
+    }
+
+    .caution {
+      border-left: 4px solid var(--red);
+      background: #fff1ef;
+      padding: 12px 14px;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      background: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .94rem;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 11px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--band);
+      color: var(--ink);
+    }
+
+    ul, ol { padding-left: 22px; }
+
+    li { margin: 7px 0; }
+
+    .tag {
+      display: inline-block;
+      margin: 2px 4px 2px 0;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 8px;
+      background: var(--band);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .82rem;
+    }
+
+    .small {
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .9rem;
+    }
+
+    .source-list {
+      columns: 2;
+      column-gap: 28px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .92rem;
+    }
+
+    .source-list li { break-inside: avoid; }
+
+    @media (max-width: 820px) {
+      .hero, .grid { grid-template-columns: 1fr; }
+      .source-list { columns: 1; }
+      table { font-size: .88rem; }
+      th, td { padding: 9px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <h1>Tom Steyer vs. Xavier Becerra for California Governor</h1>
+        <p class="dek">A voter-facing evidence guide comparing policy, record, experience, endorsements, attacks, polling, and June 2 primary strategy.</p>
+      </div>
+      <aside class="meta">
+        <strong>Last updated</strong>
+        June 2, 2026, before primary results were known.
+        <br><br>
+        <strong>Scope</strong>
+        This page compares two Democratic candidates in California's top-two governor primary. It uses public campaign materials, government records, news coverage, debate/forum coverage, polling, and organizational endorsement records.
+      </aside>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap toc" aria-label="Document navigation">
+      <a href="#bottom-line">Bottom Line</a>
+      <a href="#candidate-sections">Candidate Sections</a>
+      <a href="#policy">Policy</a>
+      <a href="#experience">Experience</a>
+      <a href="#voting-record">Voting Record</a>
+      <a href="#debates">Debates</a>
+      <a href="#governor-functions">Governor Functions</a>
+      <a href="#endorsements">Endorsements</a>
+      <a href="#punditry">Punditry</a>
+      <a href="#attacks">Attacks</a>
+      <a href="#progressive">Old Guard?</a>
+      <a href="#billionaire">Billionaire</a>
+      <a href="#polls">Polls</a>
+      <a href="#strategy">Primary Strategy</a>
+      <a href="#fact-check">Fact Check</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="bottom-line">
+      <h2>Bottom Line</h2>
+      <p>Steyer and Becerra are not mostly separated by left-right ideology on every issue. They are separated by theory of governing. Steyer is running as a wealthy outside operator who says California needs structural change, a harder line against corporate power, and execution on housing, utilities, climate, education, and taxes. Becerra is running as a long-serving government lawyer and administrator who says California needs tested public-sector competence, legal resistance to the Trump administration, health-care expertise, and coalition management.</p>
+      <p>On the evidence, Steyer is more explicitly aligned with progressive pressure groups on climate, housing abundance, labor, taxation, and single-payer rhetoric. Becerra has the deeper governmental resume, stronger establishment/elected-official network, and more health-care administrative experience. The risk with Steyer is concentrated personal wealth and limited public executive experience. The risk with Becerra is insider continuity, campaign-finance/management questions around people close to him, and more cautious or ambiguous follow-through on some progressive goals.</p>
+      <div class="note">
+        California uses a top-two primary. The top two finishers on June 2, 2026, advance to November regardless of party, so voters weighing Steyer and Becerra also had to consider whether Republican Steve Hilton might take one of the two slots.
+      </div>
+    </section>
+
+    <section id="candidate-sections">
+      <h2>Candidate Sections</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Tom Steyer</h3>
+          <p><span class="tag">Billionaire climate activist</span><span class="tag">Former hedge-fund manager</span><span class="tag">Self-funded campaign</span></p>
+          <p>Steyer founded Farallon Capital, later became a major Democratic donor and climate activist, founded NextGen America, backed California ballot measures including Proposition 39 and Proposition 56, and ran for president in 2020. His 2026 campaign emphasizes affordability and argues he has delivered policy results from outside office.</p>
+          <p><strong>Core public evidence:</strong> campaign <a href="https://www.tomsteyer.com/issues">issues page</a>, <a href="https://www.tomsteyer.com/issues/housing">housing plan</a>, <a href="https://www.tomsteyer.com/issues/tax-loopholes">tax plan</a>, <a href="https://www.tomsteyer.com/issues/climate">climate plan</a>, <a href="https://www.tomsteyer.com/issues/ai-policy">AI plan</a>, and <a href="https://www.tomsteyer.com/endorsements">endorsements page</a>.</p>
+          <p><strong>What the record suggests:</strong> He would likely use the governor's office as a pressure-and-execution platform: ballot measures, executive enforcement, agency appointments, public conflict with utilities/oil/corporate interests, and large-scale housing production goals. His campaign style also suggests willingness to spend heavily and attack rivals directly.</p>
+        </article>
+        <article class="panel">
+          <h3>Xavier Becerra</h3>
+          <p><span class="tag">Former HHS secretary</span><span class="tag">Former California attorney general</span><span class="tag">Former U.S. representative</span></p>
+          <p>Becerra served in Congress for more than two decades, became California attorney general in 2017, then served as U.S. secretary of Health and Human Services under President Biden. His campaign emphasizes health care, anti-Trump legal resistance, government experience, and the California Dream.</p>
+          <p><strong>Core public evidence:</strong> campaign <a href="https://www.xavierbecerra2026.com/priorities/">priorities page</a>, <a href="https://www.xavierbecerra2026.com/priorities/health-care/">health-care plan</a>, <a href="https://www.xavierbecerra2026.com/priorities/housing/">housing plan</a>, <a href="https://www.xavierbecerra2026.com/priorities/ai/">AI plan</a>, <a href="https://www.xavierbecerra2026.com/bio/">bio</a>, and <a href="https://www.xavierbecerra2026.com/endorsements/">endorsements page</a>.</p>
+          <p><strong>What the record suggests:</strong> He would likely govern through agency management, litigation, federal-state negotiation, legislative relationships, and administrative programs, especially on health care and consumer protection. His record also suggests a more insider-oriented coalition with legislators, labor, health-care groups, and Latino/elected networks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="policy">
+      <h2>Policy Proposals</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Issue</th>
+            <th>Steyer</th>
+            <th>Becerra</th>
+            <th>Meaningful difference</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Housing</td>
+            <td>Promises to build one million homes over four years, streamline permitting, enforce state housing law, reform zoning, use public land, slash certain fees, expand bridge/interim housing, and connect insurance resilience to climate policy. Source: <a href="https://www.tomsteyer.com/issues/housing">Steyer housing plan</a>.</td>
+            <td>Would declare a housing shortage emergency on day one, embed a senior housing delivery team across agencies, push fee reform, tighten litigation timelines, unlock modular housing, and build a Housing Affordability Master Plan. Source: <a href="https://www.xavierbecerra2026.com/priorities/housing/">Becerra housing plan</a>.</td>
+            <td>Both are more pro-production than older California Democratic orthodoxy. Steyer's plan is more numerically branded and tied to tax/market restructuring; Becerra's is more administrative and framed around state capacity.</td>
+          </tr>
+          <tr>
+            <td>Health care</td>
+            <td>Supports single-payer/CalCare rhetoric and says corporate/billionaire taxes can help fund care, child care, home care, and education. Source: <a href="https://www.tomsteyer.com/issues/care">Steyer care plan</a>.</td>
+            <td>Calls health care a human right, says he would strengthen Medi-Cal, protect coverage from federal rollback, expand telehealth, support rural/safety-net providers, and build toward universal single-payer. Source: <a href="https://www.xavierbecerra2026.com/priorities/health-care/">Becerra health-care plan</a>.</td>
+            <td>Becerra has much more direct health-care administrative experience. But reporting by <a href="https://stocktonia.org/news/politics/2026/05/23/governors-race-xavier-becerra-single-payer-healthcare/">Stocktonia/Capital & Main</a> says he has become more cautious about a standalone California single-payer push under Trump, while Steyer campaigns more aggressively on it.</td>
+          </tr>
+          <tr>
+            <td>Taxes and revenue</td>
+            <td>Would close corporate loopholes, reform commercial Prop. 13 treatment, close the water's-edge loophole, and raise about $20 billion a year without raising taxes on working people. Source: <a href="https://www.tomsteyer.com/issues/tax-loopholes">Steyer tax plan</a>.</td>
+            <td>Frames affordability around fighting price gouging, unjustified rate hikes, child-care costs, and market failures. His public platform is less centered on a named corporate-tax package. Source: <a href="https://www.xavierbecerra2026.com/priorities/">Becerra priorities</a>.</td>
+            <td>Steyer is clearer and more confrontational on progressive taxation. Becerra is more cautious and may be less likely to spend early political capital on a broad tax fight.</td>
+          </tr>
+          <tr>
+            <td>Climate and energy</td>
+            <td>Climate is a signature issue. He emphasizes defending California climate law, polluter accountability, clean infrastructure, lower electric bills, and breaking up utility monopoly power. Sources: <a href="https://www.tomsteyer.com/issues/climate">climate plan</a> and <a href="https://www.tomsteyer.com/issues/electricity">electricity plan</a>.</td>
+            <td>Supports clean energy and grid resilience as public investments, with benefits for renters, low-income households, and workers. Source: <a href="https://www.xavierbecerra2026.com/priorities/">Becerra priorities</a>.</td>
+            <td>Steyer has stronger environmental-organization validation, including <a href="https://www.tomsteyer.com/press/california-environmental-voters-endorse-steyer-for-governor">California Environmental Voters</a>, <a href="https://www.tomsteyer.com/endorsements/sierra-club">Sierra Club</a>, and <a href="https://www.tomsteyer.com/press/nrdc-action-fund-endorses-tom-steyer-for-california-governor">NRDC Action Fund</a>. Becerra has environmental justice leaders on his list, but outside environmental scorecards have been much less favorable to him.</td>
+          </tr>
+          <tr>
+            <td>Education</td>
+            <td>Promises free education from pre-K to college and to use corporate/billionaire revenue to move California into the top ten for education. Sources: <a href="https://www.tomsteyer.com/issues">issues overview</a> and <a href="https://www.cta.org/document/2026-candidate-recommendations">CTA recommendation</a>.</td>
+            <td>Education is less central in the public platform than health care, housing, AI/workforce, and affordability, though his AI plan calls for workforce programs with the public education system. Source: <a href="https://www.xavierbecerra2026.com/priorities/ai/">AI plan</a>.</td>
+            <td>Steyer has the marquee K-12 educator endorsement from CTA and CFT. Becerra has California Faculty Association, a CSU faculty union, as a dual endorsement with Tony Thurmond.</td>
+          </tr>
+          <tr>
+            <td>Immigration and Trump resistance</td>
+            <td>Calls for abolishing ICE and stopping masked ICE agents; frames himself as willing to confront Trump-era abuses. Source: <a href="https://www.tomsteyer.com/issues">Steyer issues overview</a>.</td>
+            <td>Centers "Fighting Donald Trump" and cites 122 legal wins/actions as California attorney general. Source: <a href="https://www.xavierbecerra2026.com/priorities/">Becerra priorities</a>.</td>
+            <td>Becerra has the stronger officeholding record as a legal antagonist to Trump. Steyer uses more activist language.</td>
+          </tr>
+          <tr>
+            <td>Artificial intelligence</td>
+            <td>Proposes labor guardrails and a voter-approved sovereign wealth fund funded by a token tax on corporate AI use. Source: <a href="https://www.tomsteyer.com/issues/ai-policy">Steyer AI plan</a>.</td>
+            <td>Emphasizes enforceable standards, child/family protection, transparency in automated decisions, workforce transition, and a national framework. Source: <a href="https://www.xavierbecerra2026.com/priorities/ai/">Becerra AI plan</a>.</td>
+            <td>Steyer is more redistributive and revenue-oriented; Becerra is more regulatory and standards-oriented.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="experience">
+      <h2>Experience and Governing Style</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>How Steyer's Experience Might Inform Governing</h3>
+          <p>Steyer's experience is in finance, philanthropy, ballot campaigns, climate advocacy, voter mobilization, and political spending. His strongest claim is not that he has run a state bureaucracy, but that he has repeatedly used money, organizing, and public campaigns to force policy outcomes. His record includes NextGen America and California ballot-measure advocacy, including Proposition 39 and Proposition 56, summarized in profiles by <a href="https://time.com/7335185/tom-steyer-california-governor-2026-billionaire-newsom/">Time</a>, <a href="https://www.axios.com/2025/11/19/tom-steyer-2026-race-california-governor">Axios</a>, and <a href="https://www.latimes.com/politics/story/2026-05-06/tom-steyer-tries-to-sell-voters-on-his-own-personal-change">Los Angeles Times</a>.</p>
+          <p>If elected, he might be unusually comfortable using ballot measures, public pressure, and appointment power against regulated industries. The risk is that California state government is not a campaign: execution depends on the Legislature, Department of Finance, agencies, courts, local governments, federal waivers, and organized opposition.</p>
+        </article>
+        <article class="panel">
+          <h3>How Becerra's Experience Might Inform Governing</h3>
+          <p>Becerra's experience is inside government: Congress, California attorney general, and HHS secretary. The best case for him is that the governor's job is large-scale public administration, legal defense, budget tradeoffs, appointments, and federal negotiation. AP described his decades in public office as both his main asset and a source of attacks. See <a href="https://apnews.com/article/393a6526b42c1be9ef523b7edae6d452">AP's profile</a>.</p>
+          <p>If elected, he might be more fluent in agency oversight, federal programs, health-care administration, and legislative bargaining. The risk is that a career public official may preserve existing coalitions and methods when California voters want visible disruption on housing, cost of living, and utilities.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="voting-record">
+      <h2>Past Voting Record</h2>
+      <p>Becerra has a congressional voting record; Steyer does not have a legislative voting record because he has not held elective legislative office. That asymmetry matters. A voter can audit Becerra's roll-call history through <a href="https://justfacts.votesmart.org/candidate/key-votes/26754/">Vote Smart</a>, congressional records, and summaries such as <a href="https://www.joincalifornia.com/candidate/5941">JoinCalifornia</a>. Steyer's comparable record is a public advocacy and spending record, not votes.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Record type</th>
+            <th>Steyer</th>
+            <th>Becerra</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Formal votes</td>
+            <td>No public legislative voting record. Evaluate him by ballot measures, organizations he built/funded, campaign commitments, and investment record.</td>
+            <td>Long U.S. House voting record. Critics also point to missed votes in older opposition research; voters should treat campaign opposition research as a lead, then verify through congressional records.</td>
+          </tr>
+          <tr>
+            <td>Policy action outside voting</td>
+            <td>Backed climate, tax, tobacco-tax, youth turnout, and Democratic campaigns. <a href="https://nextgenamerica.org/">NextGen America</a> describes itself as a youth-voting organization; press profiles note Steyer's spending on California measures.</td>
+            <td>As attorney general, sued or joined legal action against Trump administration policies, defended ACA-related positions, and ran California DOJ. As HHS secretary, oversaw federal health programs during the Biden administration.</td>
+          </tr>
+          <tr>
+            <td>Interpretation</td>
+            <td>His record supports a claim of progressive activism, especially climate and tax measures, but also invites scrutiny of billionaire influence and Farallon-era investments.</td>
+            <td>His record supports a claim of competence and legal/public-sector experience, but also invites scrutiny of insider networks, administrative performance, and whether long tenure equals fresh leadership.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="debates">
+      <h2>Debate Answers, Forums, and Interviews</h2>
+      <p>The debates and forums mostly reinforced the governing-style split: Steyer foregrounded affordability, taxes, utilities, housing production, and progressive structural change; Becerra foregrounded experience, legality, Trump resistance, health care, and state capacity.</p>
+      <ul>
+        <li><strong>April 28 debate:</strong> Candidates clashed on gas prices, housing, homelessness, and insurance. The <a href="https://www.latimes.com/california/story/2026-04-28/california-governor-debate-candidates-scrap-over-gas-tax-homelessness">Los Angeles Times</a> reported that Becerra was attacked over whether a governor could declare an insurance emergency; Becerra defended his legal knowledge.</li>
+        <li><strong>May 14 final debate:</strong> <a href="https://calmatters.org/politics/2026/05/california-governor-race-final-debate/">CalMatters</a> described rivals ganging up on Becerra over ethics, ideas, and consultants; Steyer promoted his approach to structural change and housing/climate issues.</li>
+        <li><strong>Housing forum moderated by Ezra Klein:</strong> The <a href="https://ternercenter.berkeley.edu/?p=6630">Terner Center</a> hosted the forum with Becerra, Steyer, Katie Porter, Matt Mahan, and Antonio Villaraigosa. Coverage by <a href="https://missionlocal.org/2026/05/california-governor-candidates-housing-abundance/">Mission Local</a> and <a href="https://stocktonia.org/news/politics/2026/05/31/california-governors-race-housing/">Stocktonia</a> emphasized splits over housing abundance, public investment, modular housing, and regulatory reform.</li>
+        <li><strong>CalMatters Q&As:</strong> CalMatters published candidate videos and a voter guide; its newsletter noted that voters could hear Steyer on California's tax structure and Becerra on health care. See <a href="https://calmatters.org/california-voter-guide-2026/governor/videos/">Governor Q&As</a>.</li>
+        <li><strong>Axios issue interviews:</strong> Axios asked candidates about gas/electricity and homelessness. Steyer answered that Big Oil manipulates supply and that utility competition could reduce electric bills; Axios reported he criticized California's overreliance on permanent supportive housing and called for more bridge housing. See <a href="https://www.axios.com/local/san-diego/2026/05/14/june-2-primary-california-gas-electricity-affordability">gas/electricity</a> and <a href="https://www.axios.com/local/san-diego/2026/05/15/california-governor-race-encampments-housing-mental-health">homelessness</a>.</li>
+      </ul>
+    </section>
+
+    <section id="governor-functions">
+      <h2>Functions of the California Governor</h2>
+      <p>California's governor leads the executive branch, proposes the state budget, signs or vetoes bills, makes appointments, manages emergencies through state law, grants clemency, commands the state militia/National Guard when not federalized, and represents the state in dealings with the federal government and other states. Public references include <a href="https://www.ca.gov/about-california/">CA.gov on California government</a>, the <a href="https://dof.ca.gov/budget/governors-budget/">Department of Finance budget process</a>, the governor's <a href="https://www.gov.ca.gov/clemency/">clemency page</a>, and the <a href="https://www.nga.org/governors/powers-and-authority/">National Governors Association overview</a>.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Governor function</th>
+            <th>How Steyer might approach it</th>
+            <th>How Becerra might approach it</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Budget proposal and fiscal agenda</td>
+            <td>Likely to propose revenue increases on corporations/billionaires and dedicate funds to education, care, housing, and utility relief.</td>
+            <td>Likely to prioritize health-care protection, Medi-Cal, safety-net providers, affordability programs, and administrative stabilization.</td>
+          </tr>
+          <tr>
+            <td>Signing/vetoing legislation</td>
+            <td>Could pressure legislators from the left on corporate power, housing enforcement, climate, utilities, and taxation.</td>
+            <td>Could use long legislative relationships and legal review to negotiate bills; may be more incremental on controversial tax or single-payer measures.</td>
+          </tr>
+          <tr>
+            <td>Appointments to agencies, boards, and commissions</td>
+            <td>Likely to appoint regulators skeptical of utilities, oil companies, and corporate influence; PUC appointments would be central to his utility agenda.</td>
+            <td>Likely to appoint experienced public administrators, health-care officials, lawyers, labor allies, and coalition figures.</td>
+          </tr>
+          <tr>
+            <td>Emergency powers and disaster response</td>
+            <td>Would likely tie wildfire, insurance, housing resilience, and climate adaptation into emergency planning and infrastructure spending.</td>
+            <td>Would likely emphasize formal emergency authority, disaster equity, keeping people housed, and legal/administrative coordination.</td>
+          </tr>
+          <tr>
+            <td>Litigation and federal-state relations</td>
+            <td>Would likely use public conflict and advocacy against Trump administration actions, but would rely heavily on the attorney general and legal team.</td>
+            <td>This is Becerra's strongest lane. His AG record suggests aggressive litigation and federal negotiation would be a central governing tool.</td>
+          </tr>
+          <tr>
+            <td>Clemency and criminal justice</td>
+            <td>Endorsements from SmartJustice and progressive groups suggest openness to reform, but he has less official record.</td>
+            <td>As former attorney general, he has a law-enforcement-facing record; progressives may scrutinize whether he would be bold enough on policing, prisons, and clemency.</td>
+          </tr>
+          <tr>
+            <td>Public agenda-setting</td>
+            <td>Very likely to use the bully pulpit aggressively, including ballot measures and mass messaging.</td>
+            <td>Likely to frame issues through competence, rights, anti-Trump defense, and public programs rather than outsider disruption.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="endorsements">
+      <h2>Endorsements: List and Synthesis</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Steyer Endorsers</h3>
+          <p><strong>Major labor and educator groups:</strong> California Teachers Association, California Federation of Teachers, California School Employees Association, California Nurses Association, United Domestic Workers, SEIU California, California Federation of Labor Unions AFL-CIO, United Brotherhood of Carpenters, UNITE HERE, IATSE, AFSCME 3299, IFPTE Local 21, CASE, UPTE-CWA Local 9119.</p>
+          <p><strong>Climate, housing, progressive, and issue groups:</strong> Sierra Club, NRDC Action Fund, California Environmental Voters, Center for Biological Diversity Action Fund, Jane Fonda Climate PAC, Courage California, Our Revolution, YIMBY Action, Abundant Housing LA, Streets For All, SmartJustice, CAIR Action, California Donor Table, Consumer Federation of California.</p>
+          <p><strong>Elected/notable leaders:</strong> Ro Khanna, Toni Atkins, Betty Yee, Jackie Speier, Henry Stern, Caroline Menjivar, Lola Smallwood-Cuevas, Alex Lee, Ash Kalra, Chris Ward, Chris Rogers, Damon Connolly, Tina McKinnor, Dawn Addis, and other state/local leaders. Source: <a href="https://www.tomsteyer.com/endorsements">Steyer endorsements</a>.</p>
+        </article>
+        <article class="panel">
+          <h3>Becerra Endorsers</h3>
+          <p><strong>Members of Congress:</strong> Nanette Barragan, Julia Brownley, Salud Carbajal, Tony Cardenas, Judy Chu, Gil Cisneros, Jim Clyburn, Lou Correa, Jim Costa, Jasmine Crockett, Ted Lieu, Raul Ruiz, Mark Takano.</p>
+          <p><strong>Statewide/legislative/local officials:</strong> Controller Malia Cohen, Insurance Commissioner Ricardo Lara, Assembly Speaker Robert Rivas, California Latino Legislative Caucus, many state senators/assemblymembers, supervisors, mayors, councilmembers, and school-board/community-college officials.</p>
+          <p><strong>Labor and organizations:</strong> AFSCME District Council 36, California Faculty Association, California Professional Firefighters, California State Council of Laborers, State Building and Construction Trades Council, IBEW California/Nevada, ILWU locals, SEIU California, UFCW Western States, California Medical Association, Planned Parenthood Affiliates of California, CHIRLA Action Fund, Equality California, UnidosUS Action Fund, Latino Victory Fund, Women's March Action, and others. Source: <a href="https://www.xavierbecerra2026.com/endorsements/">Becerra endorsements</a>.</p>
+        </article>
+      </div>
+
+      <h3>Which Endorsements Matter Most?</h3>
+      <p><strong>Steyer's most meaningful endorsements</strong> are the big educator and labor wins, plus climate and housing-abundance groups. CTA is not a small teachers' club; it says it represents <a href="https://www.cta.org/about-us">310,000 members</a> and is the largest democratic member-driven organization in California. CFT is smaller than CTA but still a serious statewide education union. CNA says it represents about 100,000 nurses in Steyer campaign materials. California Labor Federation says it represents over <a href="https://calaborfed.org/press-releases/california-unions-added-more-than-100000-members-in-2025/">1,300 affiliated unions and 2.3 million union members</a>. Environmental endorsements from Sierra Club, NRDC Action Fund, and California Environmental Voters are highly relevant because climate is central to Steyer's identity.</p>
+      <p><strong>Becerra's most meaningful endorsements</strong> are elected officials, Latino political networks, health-care institutions, reproductive-rights groups, and parts of labor. California Medical Association says it represents <a href="https://www.cmadocs.org/newsroom/news/view/ArticleId/51180/CMA-Endorses-Xavier-Becerra-for-Governor">more than 50,000 physicians and medical students</a>; that is a major health-care endorsement, though it can also signal provider-establishment comfort rather than single-payer militancy. Planned Parenthood Affiliates of California says it represents seven affiliates operating over 100 health centers, making it a substantial reproductive-health endorsement.</p>
+
+      <h3>Who Is Missing?</h3>
+      <ul>
+        <li><strong>California Democratic Party:</strong> The party did not consolidate behind either candidate; convention results showed no overwhelming consensus. The 2026 endorsing caucus results listed low shares for both Becerra and Steyer, meaning the party label itself is not a decisive validator.</li>
+        <li><strong>Top Newsom-world unity:</strong> Neither list reads as the uncontested heir to Gavin Newsom. Reporting by <a href="https://www.axios.com/2026/05/10/gavin-newsom-california-governor-race">Axios</a> described personal and political tension around multiple candidates.</li>
+        <li><strong>Single-payer purists:</strong> CNA backing Steyer is important because CNA has historically been the most visible single-payer pressure group. Becerra's CMA endorsement is respectable but not a single-payer signal; CMA has often been more provider-institutional than left-insurgent.</li>
+        <li><strong>Environmental consensus for Becerra:</strong> Becerra has environmental justice leaders, but the major climate electoral organizations tilted toward Steyer, and Greenpeace gave Steyer an A- while giving Becerra a D in its <a href="https://www.greenpeace.org/usa/california-climate-leadership-scorecard-2026-governors-race/">California climate leadership scorecard</a>.</li>
+      </ul>
+
+      <h3>Which Endorsements Might Look Stronger Than They Are?</h3>
+      <ul>
+        <li><strong>Dual endorsements dilute signal.</strong> SEIU California appears on both candidates' lists, and CFA endorsed Becerra and Tony Thurmond. A dual endorsement can mean "acceptable to us" more than "our movement is all-in."</li>
+        <li><strong>Federations are powerful but internally diverse.</strong> California Labor Federation and SEIU represent very broad coalitions. Their endorsement is important, but it does not prove uniform enthusiasm among every member local or rank-and-file bloc.</li>
+        <li><strong>Professional associations are not mass-movement validators.</strong> CMA is large and serious, but a doctors' association is not the same kind of signal as a patient, nurse, or single-payer advocacy group.</li>
+        <li><strong>Named progressive groups vary in scale.</strong> Courage California says it is the state's largest multi-issue progressive organization, which is meaningful. Smaller clubs and PACs can still be substantively important, but their names can sound broader than their actual membership or voter-mobilization capacity.</li>
+      </ul>
+    </section>
+
+    <section id="punditry">
+      <h2>Punditry: What Democratic Commentators Are Saying</h2>
+      <p>The race became a national-Democratic conversation because it tested three anxieties at once: whether California Democrats can govern affordability, whether a billionaire can buy attention, and whether the top-two system could let a Republican into November despite a blue electorate.</p>
+      <ul>
+        <li><strong>Ezra Klein / housing-abundance world:</strong> Klein moderated a major housing forum with the Terner Center, NYT, San Francisco Foundation, and Housing Action Coalition. The forum elevated housing production, permitting, modular construction, public land, and state enforcement as litmus tests for Democratic seriousness. Coverage by <a href="https://missionlocal.org/2026/05/california-governor-candidates-housing-abundance/">Mission Local</a> and <a href="https://stocktonia.org/news/politics/2026/05/31/california-governors-race-housing/">Stocktonia</a> suggests Steyer got attention from YIMBY/housing-abundance audiences, while Becerra leaned more on administrative authority.</li>
+        <li><strong>Pod Save America / Democratic strategist lane:</strong> A May 18 Pod Save America episode featured Democratic strategist Addisu Demissie with Dan Pfeiffer reacting to ads from Porter, Steyer, and Becerra, according to the episode listing shared by listeners. The frame was campaign performance and ad persuasion more than a detailed policy endorsement.</li>
+        <li><strong>KQED Political Breakdown / Forum:</strong> KQED framed the primary as a genuinely undecided Democratic choice, with Becerra, Steyer, and Porter among top Democratic options. The tone was less ideological cheerleading and more practical voter sorting.</li>
+        <li><strong>California press corps:</strong> AP, CalMatters, the Los Angeles Times, and Sacramento Bee focused on Becerra's surge, Steyer's unprecedented ad spending, and the tightening second-place contest with Hilton. The press consensus was not "Steyer vs. Becerra only"; it was "Becerra leads, Steyer and Hilton fight for second, with voter uncertainty still high."</li>
+        <li><strong>Progressive online discourse:</strong> Progressive/YIMBY Reddit and social media threads show real Steyer enthusiasm on housing and climate, skepticism about billionaire self-funding, and distrust of Becerra as establishment. These are not representative polls, but they reveal activist narratives that campaigns are trying to activate.</li>
+      </ul>
+    </section>
+
+    <section id="attacks">
+      <h2>Attacks: What the Campaigns and Allies Are Saying</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Attack</th>
+            <th>Evidence for it</th>
+            <th>Evidence against / response</th>
+            <th>Assessment</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Steyer is trying to buy the governorship.</td>
+            <td>AP reported Steyer spent or booked more than $195 million in ads, more than 20 times his nearest rival's ad spending. Source: <a href="https://apnews.com/article/ed00b8f4ef4fcfa3b30bc8864a7873bb">AP</a>.</td>
+            <td>Steyer argues he is independent of corporate donors and that outside groups backed by utilities, real estate, and others are spending against him. AP reported his spokesperson pointed to anti-Steyer independent spending.</td>
+            <td>Substantially founded as a campaign-finance critique: he is self-funding at record scale. The stronger version, "therefore his policies are fake," is not proven by spending alone.</td>
+          </tr>
+          <tr>
+            <td>Becerra is corrupt or incompetent because a former aide stole campaign funds.</td>
+            <td>AP reported former top Democratic aide Dana Williamson pleaded guilty in a scheme to steal campaign funds from Becerra when he was HHS secretary. Source: <a href="https://apnews.com/article/e348ee2b3073d52db24f1baecb254a56">AP</a>. Steyer launched a "Corrupt or Incompetent?" site: <a href="https://www.tomsteyer.com/press/steyer-for-governor-campaign-launches-corrupt-or-incompetent-website-examining-xavier-becerra-s-record">campaign release</a>.</td>
+            <td>AP also reported Becerra has not been implicated and that he told debate rivals to accept the facts.</td>
+            <td>Founded as a management/oversight question, not founded as proof Becerra personally committed wrongdoing.</td>
+          </tr>
+          <tr>
+            <td>Becerra is beholden to corporate interests, oil, utilities, or health-care establishment groups.</td>
+            <td>Steyer ads attacked Becerra's corporate influence and oil ties. See <a href="https://www.tomsteyer.com/press/new-ads-on-becerra-s-corporate-influence-so-simple-a-kid-could-understand">Steyer campaign release</a>. Environmental scorecards criticized Becerra for fossil-fuel donations and weak climate commitments. See <a href="https://centeractionfund.org/wp-content/uploads/Updated-California-Governors-Race-Environmental-Scorecard-April-2026.pdf">Center Action Fund scorecard</a>.</td>
+            <td>Becerra has environmental justice leaders, labor, Planned Parenthood, and health-care access groups on his endorsement list. He also has a public clean-energy and resilience platform.</td>
+            <td>Partly founded. The contrast is real on endorsements and climate scorecards, but "beholden" is an inference unless tied to specific votes/actions.</td>
+          </tr>
+          <tr>
+            <td>Steyer's climate image is undercut by Farallon investments in fossil fuels/private prisons.</td>
+            <td>Press profiles and past reporting note Farallon-era investments that conflict with progressive values; the Los Angeles Times reported rivals questioned his hedge fund's investments. See <a href="https://www.latimes.com/california/story/2026-05-19/tom-steyer-shatters-self-funding-record-in-california-governors-race">Los Angeles Times</a>.</td>
+            <td>Steyer says he changed course, divested from Farallon, and has spent over a decade on climate advocacy, including anti-oil and pro-climate ballot campaigns. Endorsements from major environmental groups support the view that climate organizations credit his later work.</td>
+            <td>Founded as a biographical tension. Less founded as a claim that his current climate agenda is insincere, because climate groups with relevant expertise have endorsed him.</td>
+          </tr>
+          <tr>
+            <td>Becerra walked back single-payer.</td>
+            <td>Stocktonia/Capital & Main reported Becerra replaced earlier single-payer language with a 12-point health-care plan and that aides described the need to be realistic under Trump. Source: <a href="https://stocktonia.org/news/politics/2026/05/23/governors-race-xavier-becerra-single-payer-healthcare/">Stocktonia</a>.</td>
+            <td>Becerra's current plan still says he wants to build toward universal single-payer and protect coverage from federal rollbacks. Source: <a href="https://www.xavierbecerra2026.com/priorities/health-care/">campaign plan</a>.</td>
+            <td>Mostly founded if the claim is "he became more cautious." Too strong if the claim is "he opposes single-payer."</td>
+          </tr>
+          <tr>
+            <td>Pro-Becerra influencers or pro-Steyer content violated disclosure rules.</td>
+            <td>The Los Angeles Times reported a fight over paid social-media creators, including Steyer's complaint against pro-Becerra influencers and prior complaints involving Steyer content. Source: <a href="https://www.latimes.com/politics/story/2026-05-19/in-growing-fight-steyers-campaign-says-pro-becerra-influencers-didnt-disclose-pay">Los Angeles Times</a>.</td>
+            <td>Campaigns and creators disputed blame and updated disclosures in some instances. California disclosure law is technical and complaint filing does not equal final violation.</td>
+            <td>Founded as a transparency concern. The final legal conclusion depends on FPPC or other enforcement outcomes.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="progressive">
+      <h2>Is it true that Becerra is an old guard Democrat and Steyer more progressive?</h2>
+      <div class="verdict">
+        Short answer: mostly yes as campaign branding and coalition signal, but it is an oversimplification as policy reality.
+      </div>
+      <p><strong>Why the label fits:</strong> Becerra's resume is institutional: state Assembly, Congress, House Democratic leadership, California attorney general, Biden cabinet. His endorsements are heavy with members of Congress, state legislators, statewide officials, health-care associations, and Democratic clubs. Steyer's endorsements include Our Revolution, Courage California, CNA, CTA, YIMBY Action, Sierra Club, NRDC Action Fund, California Environmental Voters, Jane Fonda Climate PAC, and other groups associated with progressive pressure campaigns.</p>
+      <p><strong>Why it can mislead:</strong> Becerra's record includes major anti-Trump litigation and health-care defense; he is not a conservative Democrat in ordinary policy terms. Steyer is a billionaire former hedge-fund manager, which is not a typical left-populist biography. And both candidates support versions of housing streamlining, clean energy, health-care expansion, and worker-oriented affordability.</p>
+      <p><strong>Best formulation:</strong> Steyer is running as the more movement-progressive and anti-corporate candidate. Becerra is running as the more institutional progressive and government-competence candidate.</p>
+    </section>
+
+    <section id="billionaire">
+      <h2>What are the pluses and minuses of electing a billionaire?</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Potential Pluses</h3>
+          <ul>
+            <li><strong>Independence from donors:</strong> A self-funded billionaire can plausibly say he does not need corporate PAC money or industry checks.</li>
+            <li><strong>Managerial and financial literacy:</strong> Steyer can credibly claim comfort with large budgets, capital markets, and investment structures.</li>
+            <li><strong>Willingness to confront powerful industries:</strong> Because he is hard to financially intimidate, he may take on utilities, oil, and real-estate interests more aggressively.</li>
+            <li><strong>Ballot-measure capacity:</strong> California governance often runs through initiatives. Steyer understands that ecosystem.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Potential Minuses</h3>
+          <ul>
+            <li><strong>Democratic legitimacy:</strong> Record self-funding can swamp the information environment and make politics feel purchasable.</li>
+            <li><strong>Blind spots from wealth:</strong> A billionaire may understand affordability analytically but not experientially.</li>
+            <li><strong>Conflict between biography and message:</strong> Farallon-era investments give rivals a ready argument that his anti-corporate identity is selective or late-arriving.</li>
+            <li><strong>Weak party accountability:</strong> A self-funded governor may be less dependent on normal coalition checks, which can be good for reform but risky for governance.</li>
+          </ul>
+        </article>
+      </div>
+      <p>The key voter question is not "is wealth automatically disqualifying?" It is whether Steyer's wealth is functioning as independence in service of public goods, or as private power seeking public office. The public record supports both concerns enough that voters should weigh them directly.</p>
+    </section>
+
+    <section id="polls">
+      <h2>What are the latest polls? How trustworthy are they?</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Poll/source</th>
+            <th>Reported result</th>
+            <th>Read</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://www.latimes.com/california/story/2026-05-30/xavier-becerra-california-governor-emerson-college-poll-results-tom-steyer-steve-hilton">Emerson College, May 27-28</a></td>
+            <td>Becerra 28%, Steyer 22%, Hilton 21%, Bianco 12%, Porter 5%, Mahan 5%.</td>
+            <td>Shows Becerra ahead and Steyer barely above Hilton for second. The Steyer-Hilton gap is effectively fragile.</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.latimes.com/california/story/2026-06-01/mystery-behind-becerra-leapfrogging-over-his-rivals-in-californias-governors-race">UC Berkeley IGS / Los Angeles Times</a></td>
+            <td>Becerra 25%, Hilton 21%, Steyer 19%.</td>
+            <td>Shows Becerra's surge but still puts Hilton slightly ahead of Steyer for second.</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.ppic.org/wp-content/uploads/crosstabs-likely-voters-0526.pdf">PPIC May 2026 crosstabs</a></td>
+            <td>Reported in press coverage as Becerra 23%, Hilton 20%, Steyer 15%.</td>
+            <td>More cautious for Steyer than Emerson; reinforces that he was not safely in top two.</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.realclearpolling.com/">RealClearPolling average/listing</a></td>
+            <td>Aggregated late polls listed Becerra, Hilton, and Steyer as the top tier.</td>
+            <td>Useful for orientation, but check underlying pollsters, dates, samples, and sponsor notes.</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Trustworthiness</h3>
+      <p>The late polls are directionally useful: Becerra rose, Hilton remained competitive, and Steyer was fighting for the second slot. They are not precise enough to decide whether Steyer or Hilton was truly ahead on election day. The top-two format, late mail voting, low-information electorate, heavy ad spending, and Democratic vote fragmentation all make error more likely. Treat any one- to three-point difference as noise unless multiple high-quality polls agree.</p>
+    </section>
+
+    <section id="strategy">
+      <h2>Possible strategic approaches to voting in the primary election on June 2</h2>
+      <p>California voters should first vote their values. But in a top-two primary, strategy is a real part of the ballot because the November matchup depends on relative placement, not party nominees.</p>
+      <ol>
+        <li><strong>Vote sincere between Steyer and Becerra.</strong> Choose the candidate you think would govern better, because both were polling in or near the top tier.</li>
+        <li><strong>Anti-Hilton strategic vote.</strong> If your priority is preventing a Republican from advancing, the late polling suggested Steyer was the more relevant Democratic competitor for Hilton's second-place slot, while Becerra was more consistently first. That makes a Steyer vote strategically plausible for voters who prefer a Becerra-Steyer November.</li>
+        <li><strong>Experience-first vote.</strong> If your priority is defeating Republicans in November with a familiar government resume and broad institutional coalition, Becerra is the strategic choice.</li>
+        <li><strong>Movement-pressure vote.</strong> If your priority is sending a signal on housing production, utilities, climate, single-payer, and corporate taxation, Steyer is the strategic choice.</li>
+        <li><strong>Avoid overfitting polls.</strong> A one-point late poll difference is not a stable fact. Use polling to understand the race shape, not to outsource your vote.</li>
+      </ol>
+    </section>
+
+    <section id="fact-check">
+      <h2>Fact-Checking Pass</h2>
+      <ul>
+        <li><strong>Election date:</strong> California's statewide direct primary is June 2, 2026. Verified through official voter-guide and AP coverage.</li>
+        <li><strong>Top-two system:</strong> California advances the top two vote-getters regardless of party. Verified through AP and CalMatters voter-guide coverage.</li>
+        <li><strong>Steyer policy claims:</strong> Housing, tax, AI, climate, care, and education descriptions are drawn from Steyer's campaign pages and linked directly.</li>
+        <li><strong>Becerra policy claims:</strong> Health-care, housing, AI, affordability, and Trump-resistance descriptions are drawn from Becerra's campaign pages and linked directly.</li>
+        <li><strong>Endorsements:</strong> Candidate endorsement lists are from official campaign pages, with outside confirmation for CTA, CMA, CFT, CFA, NRDC Action Fund, California Environmental Voters, UDW, and labor sources where available.</li>
+        <li><strong>Polls:</strong> Late poll numbers are from public reporting and poll documents available before results. Polling is presented as uncertain, especially for Steyer vs. Hilton.</li>
+        <li><strong>Attacks:</strong> Claims are separated from proof. The Becerra aide scandal is not described as personal guilt by Becerra because AP says he has not been implicated. Steyer's ad spending is described as record-scale because AP reported the ad-spending figures.</li>
+        <li><strong>Limits:</strong> This page is a public-record synthesis, not a legal brief or final election result. Some campaign-finance complaints and disclosure disputes may remain unresolved.</li>
+      </ul>
+    </section>
+
+    <section id="sources">
+      <h2>Evidence Links</h2>
+      <ul class="source-list">
+        <li><a href="https://www.tomsteyer.com/issues">Steyer campaign issues</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/housing">Steyer housing plan</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/tax-loopholes">Steyer tax plan</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/climate">Steyer climate plan</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/electricity">Steyer electricity plan</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/ai-policy">Steyer AI plan</a></li>
+        <li><a href="https://www.tomsteyer.com/issues/care">Steyer care plan</a></li>
+        <li><a href="https://www.tomsteyer.com/endorsements">Steyer endorsements</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/priorities/">Becerra priorities</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/priorities/health-care/">Becerra health care</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/priorities/housing/">Becerra housing</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/priorities/ai/">Becerra AI</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/bio/">Becerra bio</a></li>
+        <li><a href="https://www.xavierbecerra2026.com/endorsements/">Becerra endorsements</a></li>
+        <li><a href="https://calmatters.org/politics/2026/05/california-governor-race-final-debate/">CalMatters final debate</a></li>
+        <li><a href="https://www.latimes.com/california/story/2026-04-28/california-governor-debate-candidates-scrap-over-gas-tax-homelessness">LA Times April debate</a></li>
+        <li><a href="https://ternercenter.berkeley.edu/?p=6630">Terner Center housing forum</a></li>
+        <li><a href="https://missionlocal.org/2026/05/california-governor-candidates-housing-abundance/">Mission Local housing forum coverage</a></li>
+        <li><a href="https://stocktonia.org/news/politics/2026/05/31/california-governors-race-housing/">Stocktonia housing coverage</a></li>
+        <li><a href="https://apnews.com/article/ed00b8f4ef4fcfa3b30bc8864a7873bb">AP Steyer ad spending</a></li>
+        <li><a href="https://apnews.com/article/393a6526b42c1be9ef523b7edae6d452">AP Becerra experience profile</a></li>
+        <li><a href="https://apnews.com/article/e348ee2b3073d52db24f1baecb254a56">AP Becerra aide plea</a></li>
+        <li><a href="https://www.latimes.com/politics/story/2026-05-19/in-growing-fight-steyers-campaign-says-pro-becerra-influencers-didnt-disclose-pay">LA Times influencer disclosure dispute</a></li>
+        <li><a href="https://www.latimes.com/california/story/2026-05-30/xavier-becerra-california-governor-emerson-college-poll-results-tom-steyer-steve-hilton">LA Times Emerson poll</a></li>
+        <li><a href="https://www.latimes.com/california/story/2026-06-01/mystery-behind-becerra-leapfrogging-over-his-rivals-in-californias-governors-race">LA Times Berkeley IGS poll</a></li>
+        <li><a href="https://www.ppic.org/wp-content/uploads/crosstabs-likely-voters-0526.pdf">PPIC likely voter crosstabs</a></li>
+        <li><a href="https://calmatters.org/california-voter-guide-2026/governor/">CalMatters governor guide</a></li>
+        <li><a href="https://calmatters.org/california-voter-guide-2026/governor/videos/">CalMatters candidate Q&As</a></li>
+        <li><a href="https://www.ca.gov/about-california/">CA.gov California government</a></li>
+        <li><a href="https://dof.ca.gov/budget/governors-budget/">California Department of Finance budget process</a></li>
+        <li><a href="https://www.gov.ca.gov/clemency/">California governor clemency</a></li>
+        <li><a href="https://www.nga.org/governors/powers-and-authority/">National Governors Association powers overview</a></li>
+        <li><a href="https://www.cta.org/about-us">CTA membership/about</a></li>
+        <li><a href="https://www.cta.org/document/2026-candidate-recommendations">CTA 2026 recommendations</a></li>
+        <li><a href="https://www.cft.org/news-release/cft-endorses-tom-steyer-governor-california">CFT endorses Steyer</a></li>
+        <li><a href="https://www.cmadocs.org/newsroom/news/view/ArticleId/51180/CMA-Endorses-Xavier-Becerra-for-Governor">CMA endorses Becerra</a></li>
+        <li><a href="https://www.calfac.org/cfa-makes-dual-endorsement-for-california-governor/">CFA dual endorsement</a></li>
+        <li><a href="https://calaborfed.org/press-releases/california-unions-added-more-than-100000-members-in-2025/">California Labor Federation membership</a></li>
+        <li><a href="https://www.greenpeace.org/usa/california-climate-leadership-scorecard-2026-governors-race/">Greenpeace climate scorecard</a></li>
+        <li><a href="https://centeractionfund.org/wp-content/uploads/Updated-California-Governors-Race-Environmental-Scorecard-April-2026.pdf">Center Action Fund environmental scorecard</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
